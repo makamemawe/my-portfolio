@@ -29,6 +29,31 @@ To learn more about Next.js, take a look at the following resources:
 
 You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
+## Contact Form Setup
+
+This portfolio includes a contact form that sends emails and stores messages in a database. To set it up:
+
+1. Configure your email service (see [Contact Form Setup Instructions](README_CONTACT_FORM.md))
+2. Set up MongoDB for message storage
+3. Update environment variables in `.env.local`
+
+### Environment Variables
+
+Create a `.env.local` file with the following variables:
+
+```env
+# Database Configuration
+MONGODB_URI=mongodb://localhost:27017/portfolioDB
+DB_NAME=portfolioDB
+
+# Email Configuration
+EMAIL_USER=your-email@gmail.com
+EMAIL_PASS=your-app-password
+CONTACT_EMAIL=your-email@gmail.com
+```
+
+For detailed setup instructions, see [README_CONTACT_FORM.md](README_CONTACT_FORM.md).
+
 ## Deploy on Vercel
 
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
